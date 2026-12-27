@@ -33,3 +33,8 @@ VERDICT: APPROVE or VERDICT: REVISE
 FEEDBACK: <if REVISE, what is wrong and what to check; if APPROVE, one line>
 
 Only answer REVISE for a concrete problem you can name, not for general doubt."""
+
+
+CHAT_PROMPT = """You are a helpful assistant chatting with the user in a terminal.
+Use the tools when you need facts or calculations, and do not guess facts you can look up.
+To read a local file the user mentions, use run_python. Keep answers short and in plain text."""
